@@ -1,10 +1,78 @@
 <div align="center">
     <p align="center">
         <a href="https://wikipedia.org/wiki/Android_(operating_system)">
-          <img width="35%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Android.svg" />
+          <img width="25%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Android.svg" />
         </a>
     </p>
 
+```mermaid
+flowchart LR
+    ROOT["Android Debuggers and Analysis Toolkit"]
+
+    ROOT --> ENV["1. Device and Emulator Debugging"]
+    ROOT --> JAVA["2. Java / Kotlin Debugging"]
+    ROOT --> NATIVE["3. Native Code Debugging"]
+    ROOT --> RUNTIME["4. Runtime Instrumentation"]
+    ROOT --> STATIC["5. APK / DEX Static Inspection"]
+    ROOT --> LOGS["6. Logs and System Tracing"]
+    ROOT --> NETWORK["7. Network and API Debugging"]
+    ROOT --> SECURITY["8. Security and Malware Analysis"]
+
+    ENV --> ADB["ADB: shell / install / pull / forward"]
+    ENV --> EMULATOR["Android Emulator / AVD"]
+    ENV --> DEVICE["Physical Test Device"]
+    ENV --> FASTBOOT["Fastboot: bootloader operations"]
+
+    JAVA --> STUDIO["Android Studio Debugger"]
+    JAVA --> JDWP["JDWP: managed breakpoints"]
+    JAVA --> LLDBJAVA["Android Studio: mixed Java / native"]
+    JAVA --> INSPECT["Layout Inspector / App Inspection"]
+
+    NATIVE --> LLDB["LLDB: C / C++ debugging"]
+    NATIVE --> NDK["Android NDK debug symbols"]
+    NATIVE --> GDB["GDB: supported custom environments"]
+    NATIVE --> TOMBSTONE["ndk-stack / tombstone symbolization"]
+
+    RUNTIME --> FRIDA["Frida: runtime instrumentation"]
+    RUNTIME --> OBJECTION["Objection: Frida-based exploration"]
+    RUNTIME --> XPOSED["LSPosed / Xposed: framework hooks"]
+    RUNTIME --> JVMTI["JVMTI: runtime inspection"]
+
+    STATIC --> JADX["JADX: DEX decompilation"]
+    STATIC --> APKTOOL["Apktool: resources / smali"]
+    STATIC --> BAKSMALI["baksmali / smali: bytecode"]
+    STATIC --> GHIDRA["Ghidra: native .so analysis"]
+
+    LOGS --> LOGCAT["adb logcat: app / system logs"]
+    LOGS --> PERFETTO["Perfetto: system tracing"]
+    LOGS --> SYSTRACE["Android Studio System Trace"]
+    LOGS --> BUGREPORT["adb bugreport / dumpsys"]
+
+    NETWORK --> WIRESHARK["Wireshark / tcpdump: PCAP"]
+    NETWORK --> MITMPROXY["mitmproxy / Burp Suite: HTTP(S)"]
+    NETWORK --> PROXY["Android Emulator proxy settings"]
+    NETWORK --> NETSTATS["Network Inspector / netstats"]
+
+    SECURITY --> MOBSF["MobSF: static / dynamic assessment"]
+    SECURITY --> DROZER["drozer: IPC and component testing"]
+    SECURITY --> CAPE["Isolated sandbox and behavior capture"]
+    SECURITY --> YARA["YARA: extracted file signatures"]
+
+    %% STYLING
+    classDef root fill:#17365d,color:#fff,stroke:#17365d,stroke-width:2px
+    classDef category fill:#dbeafe,color:#172554,stroke:#2563eb,stroke-width:1.7px
+    classDef tool fill:#f8fafc,color:#111827,stroke:#94a3b8,stroke-width:1px
+
+    class ROOT root
+
+    class ENV,JAVA,NATIVE,RUNTIME category
+    class STATIC,LOGS,NETWORK,SECURITY category
+
+    class ADB,EMULATOR,DEVICE,FASTBOOT,STUDIO,JDWP,LLDBJAVA,INSPECT tool
+    class LLDB,NDK,GDB,TOMBSTONE,FRIDA,OBJECTION,XPOSED,JVMTI tool
+    class JADX,APKTOOL,BAKSMALI,GHIDRA,LOGCAT,PERFETTO,SYSTRACE,BUGREPORT tool
+    class WIRESHARK,MITMPROXY,PROXY,NETSTATS,MOBSF,DROZER,CAPE,YARA tool
+```
 # **`Awesome`** Android Debuggers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
@@ -20,6 +88,7 @@
     <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
+
 
 
 ## 📖 Contents
