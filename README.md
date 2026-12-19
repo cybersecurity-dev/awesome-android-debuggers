@@ -83,7 +83,7 @@ flowchart LR
 <p align="center">
     <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
     &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    <a href="https://www.youtube.com/@CyberThreatDefense"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
     &nbsp;
     <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
@@ -129,7 +129,39 @@ flowchart TD
 - [Contributors](#contributors)
 
 
-
+```mermaid
+flowchart TD
+    ROOT["Network and API Debugging"]
+    ROOT --> C1["1. Traffic capture"]
+    C1 --> T1_1["Wireshark / tcpdump: PCAP"]
+    C1 --> T1_2["Android Emulator network capture"]
+    C1 --> T1_3["Capture DNS / TLS / HTTP metadata"]
+    C1 --> T1_4["Correlate sockets with app UID"]
+    ROOT --> C2["2. HTTP inspection"]
+    C2 --> T2_1["mitmproxy: authorized HTTP(S) proxy"]
+    C2 --> T2_2["Burp Suite: request / response review"]
+    C2 --> T2_3["Test CA trust configuration"]
+    C2 --> T2_4["Note certificate pinning limits"]
+    ROOT --> C3["3. Platform inspection"]
+    C3 --> T3_1["Android Studio Network Inspector"]
+    C3 --> T3_2["adb shell dumpsys connectivity"]
+    C3 --> T3_3["netstats / UID traffic counters"]
+    C3 --> T3_4["Check VPN / proxy / DNS settings"]
+    ROOT --> C4["4. Malware behavior"]
+    C4 --> T4_1["Isolated DNS / service emulation"]
+    C4 --> T4_2["Observe beacon intervals and retries"]
+    C4 --> T4_3["Extract domains / IPs / URL paths"]
+    C4 --> T4_4["Preserve PCAP with timestamps"]
+    classDef root fill:#17365d,color:#fff,stroke:#17365d,stroke-width:2px
+    classDef category fill:#eef6ff,color:#111827,stroke:#db2777,stroke-width:2px
+    classDef tool fill:#f8fafc,color:#111827,stroke:#94a3b8,stroke-width:1px
+    class ROOT root
+    class C1,C2,C3,C4 category
+    class T1_1,T1_2,T1_3,T1_4 tool
+    class T2_1,T2_2,T2_3,T2_4 tool
+    class T3_1,T3_2,T3_3,T3_4 tool
+    class T4_1,T4_2,T4_3,T4_4 tool
+```
 ##
 
 ### My Other Awesome Lists
