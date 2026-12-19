@@ -89,12 +89,48 @@ flowchart LR
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
-
+```mermaid
+flowchart TD
+    ROOT["Device and Emulator Debugging"]
+    ROOT --> C1["1. Device communication"]
+    C1 --> T1_1["adb devices: discover authorized devices"]
+    C1 --> T1_2["adb shell: controlled device commands"]
+    C1 --> T1_3["adb install / pull / push: app and files"]
+    C1 --> T1_4["adb forward / reverse: local port mapping"]
+    ROOT --> C2["2. Emulation"]
+    C2 --> T2_1["Android Studio AVD Manager"]
+    C2 --> T2_2["Android Emulator: API and ABI selection"]
+    C2 --> T2_3["Snapshots and disposable emulator data"]
+    C2 --> T2_4["Test arm64 / x86_64 compatibility"]
+    ROOT --> C3["3. Physical devices"]
+    C3 --> T3_1["Dedicated test phone / tablet"]
+    C3 --> T3_2["USB debugging and authorization"]
+    C3 --> T3_3["Developer options and build information"]
+    C3 --> T3_4["Record OS version and security patch"]
+    ROOT --> C4["4. Boot and containment"]
+    C4 --> T4_1["fastboot: supported bootloader tasks"]
+    C4 --> T4_2["Use isolated test Wi-Fi / proxy"]
+    C4 --> T4_3["Avoid personal accounts and real data"]
+    C4 --> T4_4["Restore clean device image after tests"]
+    classDef root fill:#17365d,color:#fff,stroke:#17365d,stroke-width:2px
+    classDef category fill:#eef6ff,color:#111827,stroke:#2563eb,stroke-width:2px
+    classDef tool fill:#f8fafc,color:#111827,stroke:#94a3b8,stroke-width:1px
+    class ROOT root
+    class C1,C2,C3,C4 category
+    class T1_1,T1_2,T1_3,T1_4 tool
+    class T2_1,T2_2,T2_3,T2_4 tool
+    class T3_1,T3_2,T3_3,T3_4 tool
+    class T4_1,T4_2,T4_3,T4_4 tool
+```
 
 ## 📖 Contents
 - [My Other Awesome Lists](#my-other-awesome-lists)
 - [Contributing](#contributing)
 - [Contributors](#contributors)
+
+
+
+##
 
 ### My Other Awesome Lists
 You can access the my other awesome lists [here](https://cyberthreatdefence.com/my_awesome_lists)
